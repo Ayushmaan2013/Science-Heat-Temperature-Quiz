@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heat and Temperature Quiz - Subjective</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Heat and Temperature Quiz</h1>
+<div class="page-actions">
+  <a class="nav-link" href="index.html">Back to MCQ Page</a>
+</div>
+
+<div class="container single-column">
+  <div class="card">
+    <h2>Subjective Questions (Application-based)</h2>
+
+    <ol>
+      <li>
+        Rita went to buy a cooking pot with her mother. They saw a nicely designed iron pot, with a iron handle, and Rita wanted to take that, but her mother refused. Rita asked why. How would you explain her?
+        <br>
+        <textarea id="input-s1" class="subjective-input" placeholder="Write your answer here..."></textarea>
+        <button onclick="showAnswerIfBlank('s1', 'input-s1', 'note-s1', this)">Show Answer</button>
+        <div id="note-s1" class="subjective-note"></div>
+        <div id="s1" class="model-answer" style="display:none;">
+          1. Rita's mother refused, as the cooking pot was made of a iron handle. Since iron is a good conductor of heat, by conduction, heat can travel molecules by molecules to the handle. If we touch that handle, we can experience burns. So, we should use a utensil with a wooden or plastic or bakelite handle.
+        </div>
+      </li>
+
+      <li>
+        Why are railway tracks not joined tightly, and small gaps are left between them?
+        <br>
+        <textarea id="input-s2" class="subjective-input" placeholder="Write your answer here..."></textarea>
+        <button onclick="showAnswerIfBlank('s2', 'input-s2', 'note-s2', this)">Show Answer</button>
+        <div id="note-s2" class="subjective-note"></div>
+        <div id="s2" class="model-answer" style="display:none;">
+          2. Railway tracks are not joined. It is because in summer, the heat can conduct in the railway track. The molecules now vibrate, and so the object expands. If there is too mush heat, the object can expand and bend, causing chances of accidents of trains. SO gaps are left behind, and as the metals expand, they wont be able to bend
+        </div>
+      </li>
+
+      <li>
+        Why are hollow bricks preferred over solid bricks? (Hint: related to conduction)
+        <br>
+        <textarea id="input-s3" class="subjective-input" placeholder="Write your answer here..."></textarea>
+        <button onclick="showAnswerIfBlank('s3', 'input-s3', 'note-s3', this)">Show Answer</button>
+        <div id="note-s3" class="subjective-note"></div>
+        <div id="s3" class="model-answer" style="display:none;">
+          3. Nowadays, people are using hollow bricks more than whole bricks. It is because whole bricks provide continuous flow of heat through molecules, and so it makes hotter in summer, and cooler in winters. Hollow bricks have trapped air in them, which is a poor conductor of heat and the molecules are loosely packed. Due to this, heat cannot flow out or in easily through conduction, keeping the house cooler in summers and warmer in winters.
+      </li>
+
+      <li>
+        A room heater is placed on the floor, while an air conditioner is placed near the ceiling. Explain using convection currents.
+        <br>
+        <textarea id="input-s4" class="subjective-input" placeholder="Write your answer here..."></textarea>
+        <button onclick="showAnswerIfBlank('s4', 'input-s4', 'note-s4', this)">Show Answer</button>
+        <div id="note-s4" class="subjective-note"></div>
+        <div id="s4" class="model-answer" style="display:none;">
+          4. These two devices are placed alternatively due to how convection currents work. In case of a room heater, it is placed on the floor, as cool air is more denser, and is settled down, so the room heater can heat it (close to the floor) and the air becomes less dense and warms up and flows up, and other cool air which flows down also get heated up, in time heating the entire room. In case of an AC, warm air is less dense and floats up, and the AC, being near the ceiling, is able to cool the air easily, and the air becomes more dense and heavier, settling down, while more warm air rise up and get cooled again, in time cooling the entire room.
+      </li>
+    </ol>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

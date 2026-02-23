@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heat and Temperature Quiz - MCQ</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Heat and Temperature Quiz</h1>
+<div class="page-actions">
+  <a class="nav-link" href="subjective.html">Go to Subjective Questions</a>
+</div>
+
+<div class="container single-column">
+  <div class="card">
+    <div class="quiz-header">
+      <h2>MCQs</h2>
+      <p>Choose the correct option(s) and press submit for each question.</p>
+    </div>
+
+    <article class="question-block">
+      <p class="question-title">1. A student touches a hot cup of tea and feels warmth. What explains this?</p>
+      <label class="option"><input type="checkbox" name="q1" value="Temperature difference causes heat flow"> Due to the temperature difference, heat flows to the hand through conduction</label>
+      <label class="option"><input type="checkbox" name="q1" value="Heat is energy transferred due to temperature difference"> Heat is energy transferred due to temperature difference</label>
+      <label class="option"><input type="checkbox" name="q1" value="Tea temperature is heat"> Tea temperature is heat</label>
+      <button onclick="checkAnswer('q1')">Submit</button>
+      <div id="feedback-q1"></div>
+    </article>
+
+    <article class="question-block">
+      <p class="question-title">2. Which scale is commonly used to measure body temperature?</p>
+      <label class="option"><input type="checkbox" name="q2" value="Celsius"> Celsius</label>
+      <label class="option"><input type="checkbox" name="q2" value="Fahrenheit"> Fahrenheit</label>
+      <label class="option"><input type="checkbox" name="q2" value="Kelvin"> Kelvin</label>
+      <button onclick="checkAnswer('q2')">Submit</button>
+      <div id="feedback-q2"></div>
+    </article>
+
+    <article class="question-block">
+      <p class="question-title">3. Which thermometers are used in laboratories? (Multiple correct)</p>
+      <label class="option"><input type="checkbox" name="q3" value="Mercury"> Mercury thermometer</label>
+      <label class="option"><input type="checkbox" name="q3" value="Alcohol"> Alcohol thermometer</label>
+      <label class="option"><input type="checkbox" name="q3" value="Plastic"> Plastic thermometer</label>
+      <button onclick="checkAnswer('q3')">Submit</button>
+      <div id="feedback-q3"></div>
+    </article>
+
+    <article class="question-block">
+      <p class="question-title">4. Why is the handle of a hot utensil made of plastic?</p>
+      <label class="option"><input type="checkbox" name="q4" value="cond"> To burn your hand (conductor)</label>
+      <label class="option"><input type="checkbox" name="q4" value="insu"> To keep your hands safe (insulator)</label>
+      <label class="option"><input type="checkbox" name="q4" value="Dig"> For style</label>
+      <button onclick="checkAnswer('q4')">Submit</button>
+      <div id="feedback-q4"></div>
+    </article>
+
+    <article class="question-block">
+      <p class="question-title">5. Heat is scientifically defined as:</p>
+      <label class="option"><input type="checkbox" name="q5" value="Heat is energy in transfer"> Energy in transfer due to temperature difference</label>
+      <label class="option"><input type="checkbox" name="q5" value="Heat is temperature"> Temperature of a body</label>
+      <button onclick="checkAnswer('q5')">Submit</button>
+      <div id="feedback-q5"></div>
+    </article>
+
+    <article class="question-block">
+      <p class="question-title">6. A pot of water is heated on a stove. Which heat transfer modes occur? (Multiple correct)</p>
+      <label class="option"><input type="checkbox" name="q6" value="Conduction"> Conduction</label>
+      <label class="option"><input type="checkbox" name="q6" value="Convection"> Convection</label>
+      <label class="option"><input type="checkbox" name="q6" value="Radiation"> Radiation</label>
+      <label class="option"><input type="checkbox" name="q6" value="Reflection"> Reflection</label>
+      <button onclick="checkAnswer('q6')">Submit</button>
+      <div id="feedback-q6"></div>
+    </article>
+
+    <article class="question-block image-question">
+      <p class="question-title">7. Observe the image. Why does the spoon handle become hot after some time?</p>
+      <img src="images/conduction-spoon.svg" alt="Hot soup with metal spoon showing heat flow" class="question-image">
+      <label class="option"><input type="checkbox" name="q7" value="Conduction from soup to spoon"> Heat moves through the metal spoon by conduction from the hot soup</label>
+      <label class="option"><input type="checkbox" name="q7" value="Spoon creates heat by itself"> The spoon produces its own heat automatically</label>
+      <label class="option"><input type="checkbox" name="q7" value="Only radiation heats handle"> Only radiation is responsible for heating the entire handle</label>
+      <button onclick="checkAnswer('q7')">Submit</button>
+      <div id="feedback-q7"></div>
+    </article>
+
+    <article class="question-block image-question">
+      <p class="question-title">8. Look at the room-heater diagram. Which statement best matches the arrows shown?</p>
+      <img src="images/convection-room.svg" alt="Room heater convection current diagram" class="question-image">
+      <label class="option"><input type="checkbox" name="q8" value="Warm rises cool sinks"> Warm air rises while cooler air sinks, creating convection currents</label>
+      <label class="option"><input type="checkbox" name="q8" value="Cool rises warm sinks"> Cool air rises and warm air sinks near the heater</label>
+      <label class="option"><input type="checkbox" name="q8" value="No air movement"> Air does not move; only direct conduction happens in the room</label>
+      <button onclick="checkAnswer('q8')">Submit</button>
+      <div id="feedback-q8"></div>
+    </article>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
