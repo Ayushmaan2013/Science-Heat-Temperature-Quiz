@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6fbff"/>
+      <stop offset="100%" stop-color="#dff2ff"/>
+    </linearGradient>
+    <linearGradient id="soup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb36b"/>
+      <stop offset="100%" stop-color="#ff7f50"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#e4572e"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="500" fill="url(#bg)"/>
+
+  <text x="450" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#1c3b57" font-weight="700">
+    Spoon in Hot Soup
+  </text>
+
+  <ellipse cx="330" cy="250" rx="180" ry="80" fill="#a9b8c7"/>
+  <rect x="150" y="180" width="360" height="140" rx="25" fill="#8fa2b3"/>
+  <ellipse cx="330" cy="190" rx="170" ry="60" fill="url(#soup)"/>
+
+  <rect x="300" y="95" width="22" height="210" rx="11" fill="#c5ccd4" transform="rotate(22 311 200)"/>
+  <ellipse cx="270" cy="285" rx="34" ry="22" fill="#c5ccd4" transform="rotate(22 270 285)"/>
+
+  <path d="M230 215 C300 180, 360 160, 470 140" stroke="#e4572e" stroke-width="7" fill="none" marker-end="url(#arrow)"/>
+  <text x="500" y="135" font-family="Arial, sans-serif" font-size="27" fill="#b63b17" font-weight="700">Heat Flow</text>
+
+  <text x="220" y="193" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="700">Hot Soup</text>
+  <text x="490" y="188" font-family="Arial, sans-serif" font-size="24" fill="#1c3b57" font-weight="700">Metal Spoon</text>
+
+  <text x="450" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#274b69">
+    Heat travels from the hotter soup to the cooler spoon handle by conduction.
+  </text>
+</svg>
